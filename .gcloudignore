@@ -1,0 +1,57 @@
+# This file specifies files that are *not* uploaded to Google Cloud
+# using gcloud. It follows the same syntax as .gitignore.
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.log.*
+
+# Data files (not needed in cloud)
+*.csv
+!config.json.template
+
+# Credentials (should use Secret Manager)
+google_credentials.json
+credentials.json
+*.json
+!config.json.template
+!package.json
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+!README_DEPLOYMENT.md
+
+# Test files
+test_*.py
+*_test.py
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+

@@ -1,0 +1,28 @@
+{
+  "odds_api": {
+    "api_key": "YOUR_API_KEY_HERE",
+    "source": "theoddsapi",
+    "regions": [
+      "us"
+    ],
+    "markets": [
+      "h2h",
+      "spreads",
+      "totals"
+    ]
+  },
+  "nhl_api": {
+    "season": null,
+    "game_type": 2
+  },
+  "output": {
+    "default_csv": "goalie_matchups.csv",
+    "starting_goalies_csv": "starting_goalies.csv",
+    "goalie_stats_csv": "all_goalies_last4.csv",
+    "google_sheets": {
+      "enabled": false,
+      "spreadsheet_id": "",
+      "worksheet_name": "Matchups"
+    }
+  }
+}

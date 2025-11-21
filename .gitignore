@@ -1,0 +1,32 @@
+# Configuration files (may contain API keys)
+config.json
+google_credentials.json
+credentials.json
+*-integration-*.json
+betting-model-integration-*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Data files
+*.csv
+!manual_odds.csv
+!config.json.template
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
